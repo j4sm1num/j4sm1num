@@ -2,7 +2,7 @@
   <img src="assets/header.svg" alt="j4sm1num: network engineer, cybersecurity clown, vibe clown(coder)" width="100%">
 </p>
 
-<p align="center"><strong>Ruben</strong>, 21, Barcelona. Also known as <strong>жасмунун</strong>.<br>🎬 <strong>The Creator of SANYECHKA PRODUCTION</strong><br><em>I do not smile at green tests. I honk.</em> 🤡</p>
+<p align="center"><strong>Ruben</strong>, 21, Barcelona. Also known as <strong>жасмунун</strong>.<br>🎬 <strong>The Creator of SANYECHKA DEVELOPMENT</strong><br><em>I do not smile at green tests. I honk.</em> 🤡</p>
 
 ## 🪪 Papers, please
 
@@ -11,7 +11,7 @@ $ cat /etc/clown-release
 
 NAME="Ruben"
 ALIASES="j4sm1num, жасмунун"
-TITLE="The Creator of SANYECHKA PRODUCTION"
+TITLE="The Creator of SANYECHKA DEVELOPMENT"
 VERSION="21"
 LOCATION="Barcelona, Spain"
 UPTIME="21 years, no planned maintenance"
