@@ -2,7 +2,7 @@
   <img src="assets/header.svg" alt="j4sm1num: network engineer, cybersecurity clown, vibe clown(coder)" width="100%">
 </p>
 
-<p align="center"><strong>Ruben</strong>, 21, Barcelona. Also known as <strong>жасмунун</strong>.<br>🎬 <strong>The Creator of SANYECHKA DEVELOPMENT</strong><br><em>I do not smile at green tests. I honk.</em> 🤡</p>
+<p align="center"><strong>Ruben</strong>, 21, Barcelona. Also known as <strong>жасмунун</strong>.<br>🎬 <strong>The Creator of <a href="https://github.com/SANYECHKA-DEVELOPMENT">SANYECHKA DEVELOPMENT</a></strong><br><em>I do not smile at green tests. I honk.</em> 🤡</p>
 
 ## 🪪 Papers, please
 
@@ -57,7 +57,7 @@ PORT       STATE      SERVICE    NOTES
 | **[rustyroute](https://github.com/j4sm1num/rustyroute)** | Traceroute that asks several hops at once. Silent routers are left to their silence. |
 | **[larping](https://github.com/j4sm1num/larping)** | A ping that is only pretending to be ping. No root, no `unsafe`, full costume. |
 | **[rURL](https://github.com/j4sm1num/rURL)** | An HTTP client for the command line, with rustls and good manners. |
-| **[MISH Effects](https://github.com/j4sm1num/mish-effects)** 🎬 | Open-source motion graphics and compositing on the GPU. Dug up together with [TopNots](https://github.com/TopNots) and [nymax533](https://github.com/nymax533). |
+| **[MISH Effects](https://github.com/SANYECHKA-DEVELOPMENT/mish-effects)** 🎬 | Open-source motion graphics and compositing on the GPU. Dug up together with [TopNots](https://github.com/TopNots) and [nymax533](https://github.com/nymax533). |
 
 ## 🧪 In the cauldron
 
