@@ -2,9 +2,42 @@
   <img src="assets/header.svg" alt="j4sm1num: network engineer, cybersecurity clown, vibe clown(coder)" width="100%">
 </p>
 
-<p align="center"><strong>Ruben</strong>, 21, Barcelona. Also known as <strong>жасмунун</strong>.<br>🎬 <strong>The Creator of <a href="https://github.com/SANYECHKA-DEVELOPMENT">SANYECHKA DEVELOPMENT</a></strong><br><em>I do not smile at green tests. I honk.</em> 🤡</p>
+<p align="center"><strong>Ruben</strong>, 21, Barcelona. Also known as <strong>жасмунун</strong>.<br><strong>The Creator of <a href="https://github.com/SANYECHKA-DEVELOPMENT">SANYECHKA DEVELOPMENT</a></strong><br><em>I do not smile at green tests. I honk.</em></p>
 
-## 🪪 Papers, please
+## Who lives in this web
+
+- **Network Engineer.** I live in a web. Parts of it even route.
+- **CyberSecurity Clown.** I look for open ports. You left one open, so the joke is on you.
+- **Vibe Clown (Coder).** The code works and nobody asks why. Least of all me.
+
+The sun is out in Barcelona. I am not.
+
+## Things I brought to life
+
+<p align="center">
+  <a href="https://github.com/j4sm1num/T.R.A.N.S"><img src="assets/card-trans.svg" alt="T.R.A.N.S: a port scanner you talk to in sentences" width="49%"></a>
+  <a href="https://github.com/j4sm1num/rARP"><img src="assets/card-rarp.svg" alt="rARP: who is on the wire, and who only pretends" width="49%"></a>
+  <a href="https://github.com/j4sm1num/rustyroute"><img src="assets/card-rustyroute.svg" alt="rustyroute: traceroute that asks several hops at once" width="49%"></a>
+  <a href="https://github.com/j4sm1num/larping"><img src="assets/card-larping.svg" alt="larping: not really ping, plays one very well" width="49%"></a>
+  <a href="https://github.com/j4sm1num/rURL"><img src="assets/card-rurl.svg" alt="rURL: an HTTP client with good manners" width="49%"></a>
+  <a href="https://github.com/SANYECHKA-DEVELOPMENT/mish-effects"><img src="assets/card-mish.svg" alt="MISH Effects: motion graphics on the GPU, for free" width="49%"></a>
+</p>
+
+<p align="center"><sub>All in Rust: the borrow checker is the only one who judges harder than Wednesday.<br>MISH Effects was dug up together with <a href="https://github.com/TopNots">TopNots</a> and <a href="https://github.com/nymax533">nymax533</a>.</sub></p>
+
+## Find the clown
+
+<p align="center">
+  <a href="trace/README.md"><img src="assets/packet.svg" alt="A packet with a red nose hops from router to router, its TTL going down, until it meets the clown" width="100%"></a>
+</p>
+
+You are a packet. Four hops, one clown, several bad ideas: [start here](trace/README.md).
+
+## Papers, please
+
+<details>
+<summary>Show the papers</summary>
+<blockquote>
 
 ```console
 $ cat /etc/clown-release
@@ -20,18 +53,11 @@ MOOD="Wednesday"
 SUPPORT="none, but I can honk"
 ```
 
-## 🕸️ Who lives in this web
-
-| | |
-|:--:|:--|
-| 🕸️ | **Network Engineer.** I live in a web. Parts of it even route. |
-| 🤡 | **CyberSecurity Clown.** I look for open ports. You left one open, so the joke is on you. |
-| 🎪 | **Vibe Clown (Coder).** The code works and nobody asks why. Least of all me. |
-| ☀️ | **Barcelona, Spain.** The sun is out. I am not. |
-| 🖤 | **Wednesday** is my favourite series, and my favourite day for a maintenance window. |
-| 🦀 | **Rust.** The borrow checker is the only one who judges harder than Wednesday. |
-
-## 🔦 One scan of me
+</blockquote>
+</details>
+<details>
+<summary>Scan me</summary>
+<blockquote>
 
 ```console
 $ sudo trans j4sm1num --open
@@ -46,24 +72,20 @@ PORT       STATE      SERVICE    NOTES
 8080/tcp   closed     siesta     try again after five
 ```
 
-<sub>The scan is staged. The scanner is real, and it is the first one below.</sub>
+<sub>The scan is staged. The scanner is real: it is [T.R.A.N.S](https://github.com/j4sm1num/T.R.A.N.S).</sub>
 
-## ⚰️ Things I brought to life
-
-| | |
-|:--|:--|
-| **[T.R.A.N.S](https://github.com/j4sm1num/T.R.A.N.S)** | A network scanner you talk to in sentences: eight TCP probes, UDP, services, reports. |
-| **[rARP](https://github.com/j4sm1num/rARP)** | Finds everyone on the local network, and whoever pretends to be someone else. |
-| **[rustyroute](https://github.com/j4sm1num/rustyroute)** | Traceroute that asks several hops at once. Silent routers are left to their silence. |
-| **[larping](https://github.com/j4sm1num/larping)** | A ping that is only pretending to be ping. No root, no `unsafe`, full costume. |
-| **[rURL](https://github.com/j4sm1num/rURL)** | An HTTP client for the command line, with rustls and good manners. |
-| **[MISH Effects](https://github.com/SANYECHKA-DEVELOPMENT/mish-effects)** 🎬 | Open-source motion graphics and compositing on the GPU. Dug up together with [TopNots](https://github.com/TopNots) and [nymax533](https://github.com/nymax533). |
-
-## 🧪 In the cauldron
+</blockquote>
+</details>
+<details>
+<summary>Look into the cauldron</summary>
+<blockquote>
 
 `Rust` `tokio` `hyper` `rustls` · `TCP` `UDP` `ICMP` `ARP` `DNS` `TLS` `IPv6` · `Linux` `macOS` `Windows`
 
-## 🚪 Knock three times
+</blockquote>
+</details>
+
+## Knock three times
 
 Bring your bugs to the Issues of any project above. Dead ones are welcome too. English or Russian, with the same face for both.
 
