@@ -75,4 +75,4 @@ You made it. [Sign the guest book](https://github.com/j4sm1num/j4sm1num/issues/n
 
 ---
 
-<sub>Every way that ends badly here is one that packets really take. The one who draws them for a living is [rustyroute](https://github.com/j4sm1num/rustyroute). [Back to the web](../README.md).</sub>
+<sub>Every way that ends badly here is one that packets really take. The one who draws them for a living is [rustyroute](https://github.com/j4sm1num/rustyroute). [Back to the web](https://github.com/j4sm1num).</sub>
