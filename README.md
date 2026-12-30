@@ -2,7 +2,7 @@
   <img src="assets/header.svg" alt="j4sm1num: network engineer, cybersecurity clown, vibe clown(coder)" width="100%">
 </p>
 
-<p align="center"><strong>Ruben</strong>, 21, Barcelona. Also known as <strong>жасмунун</strong>.<br><strong>The Creator of <a href="https://github.com/SANYECHKA-DEVELOPMENT">SANYECHKA DEVELOPMENT</a></strong><br><em>I do not smile at green tests. I honk.</em></p>
+<p align="center"><strong>Rubén</strong>, 21, Barcelona. Also known as <strong>жасмунун</strong>.<br><strong>The Creator of <a href="https://github.com/SANYECHKA-DEVELOPMENT">SANYECHKA DEVELOPMENT</a></strong><br><em>I do not smile at green tests. I honk.</em></p>
 
 ## Who lives in this web
 
@@ -42,7 +42,7 @@ You are a packet. Four hops, one clown, several bad ideas: [start here](trace/RE
 ```console
 $ cat /etc/clown-release
 
-NAME="Ruben"
+NAME="Rubén"
 ALIASES="j4sm1num, жасмунун"
 TITLE="The Creator of SANYECHKA DEVELOPMENT"
 VERSION="21"
