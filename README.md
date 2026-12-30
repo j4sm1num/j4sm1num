@@ -111,8 +111,7 @@ Bring your bugs to the Issues of any project above. Dead ones are welcome too. E
 ```console
 $ larping guestbook
 
-Request timeout for icmp_seq 0
-Nobody has honked yet. The first reply is still free.
+64 bytes from j4sm1num: icmp_seq=1 ttl=13 time=2026-12-30  honk
 ```
 <!-- honks:end -->
 
