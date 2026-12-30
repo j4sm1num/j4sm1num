@@ -25,6 +25,24 @@ The sun is out in Barcelona. I am not.
 
 <p align="center"><sub>All in Rust: the borrow checker is the only one who judges harder than Wednesday.<br>MISH Effects was dug up together with <a href="https://github.com/TopNots">TopNots</a> and <a href="https://github.com/nymax533">nymax533</a>.</sub></p>
 
+## Last seen on the wire
+
+<!-- wire:begin -->
+```console
+$ rustyroute j4sm1num --latest
+
+ 1  MISH Effects  last seen 2026-12-30  v0.1.0, 2026-12-28
+ 2  T.R.A.N.S     last seen 2026-12-08  no release yet
+ 3  rustyroute    last seen 2026-12-07  no release yet
+ 4  rURL          last seen 2026-12-07  no release yet
+ 5  rARP          last seen 2026-12-07  no release yet
+ 6  larping       last seen 2026-12-07  no release yet
+ 7  * * *         PhotoMISH, MISH Pro: no reply yet
+```
+<!-- wire:end -->
+
+<sub>The route is traced anew every morning. The tracer is real: it is [rustyroute](https://github.com/j4sm1num/rustyroute).</sub>
+
 ## Find the clown
 
 <p align="center">
@@ -88,6 +106,17 @@ PORT       STATE      SERVICE    NOTES
 ## Knock three times
 
 Bring your bugs to the Issues of any project above. Dead ones are welcome too. English or Russian, with the same face for both.
+
+<!-- honks:begin -->
+```console
+$ larping guestbook
+
+Request timeout for icmp_seq 0
+Nobody has honked yet. The first reply is still free.
+```
+<!-- honks:end -->
+
+<sub>[Sign the guest book](https://github.com/j4sm1num/j4sm1num/issues/new?title=honk&body=64%20bytes%20from%20me%3A%20) and your echo comes back here.</sub>
 
 <p align="center">
   <img src="assets/footer.svg" alt="A clown glove walks along a thread on its fingers: that is all, honk" width="100%">
