@@ -31,7 +31,7 @@ The sun is out in Barcelona. I am not.
 ```console
 $ rustyroute j4sm1num --latest
 
- 1  MISH Effects  last seen 2026-12-30  v0.1.0, 2026-12-28
+ 1  MISH Effects  last seen 2026-12-31  v0.1.0, 2026-12-28
  2  T.R.A.N.S     last seen 2026-12-08  no release yet
  3  rustyroute    last seen 2026-12-07  no release yet
  4  rURL          last seen 2026-12-07  no release yet
